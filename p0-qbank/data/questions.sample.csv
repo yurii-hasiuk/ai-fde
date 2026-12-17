@@ -1,0 +1,5 @@
+id,text,topic,level,tags
+csv-001,Що таке віртуальне оточення і навіщо uv?,python,1,tooling;uv
+csv-002,Як pytest-фікстури замінюють beforeEach?,python,2,testing;pytest
+csv-003,Як працює RRF у гібридному пошуку?,llm,3,rag;search
+csv-004,Рядок із неправильним рівнем,llm,abc,rag

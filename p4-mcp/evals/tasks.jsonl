@@ -1,0 +1,5 @@
+{"id": "t1", "task": "Підбери 5 питань з Angular для кандидата рівня Middle.", "expected_tools": ["qbank_build_quiz"]}
+{"id": "t2", "task": "Чи є в базі питання про event loop?", "expected_tools": ["qbank_search"]}
+{"id": "t3", "task": "Додай питання: «Що таке Pod у Kubernetes?», тема devops, рівень 1.", "expected_tools": ["qbank_add"]}
+{"id": "t4", "task": "Склади план співбесіди на Python Senior: по два питання з async і з тестування.", "expected_tools": ["qbank_search"]}
+{"id": "t5", "task": "Які теми є в базі і скільки в кожній питань?", "expected_tools": [], "expected_resources": ["qbank://topics"]}

@@ -1,0 +1,33 @@
+[project]
+name = "qbank"
+version = "0.1.0"
+description = "Проєкт розділу 0: CLI-утиліта для бази питань асесменту"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.9",
+    "structlog>=24.4",
+    "typer>=0.15",
+]
+
+[project.scripts]
+qbank = "qbank.cli:app"
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.8", "mypy>=1.13"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]

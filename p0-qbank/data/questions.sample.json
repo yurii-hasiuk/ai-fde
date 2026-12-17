@@ -1,0 +1,16 @@
+[
+  {"id": "py-001", "text": "Що таке event loop і чому async-код не блокує потік?", "topic": "Python", "level": 2, "tags": ["async", "event loop"]},
+  {"id": "py-002", "text": "Чим list відрізняється від tuple і коли брати кожен?", "topic": "python", "level": 1, "tags": ["basics"]},
+  {"id": "py-003", "text": "Чому змінюваний аргумент за замовчуванням спільний між викликами?", "topic": "python", "level": 2, "tags": ["pitfalls", "functions"]},
+  {"id": "py-004", "text": "Як asyncio.gather поводиться, коли одна з корутин кидає виняток?", "topic": "python", "level": 3, "tags": ["async", "errors"]},
+  {"id": "ng-001", "text": "Як працює change detection і що змінює OnPush?", "topic": "Angular", "level": 2, "tags": ["change detection", "performance"]},
+  {"id": "ng-002", "text": "Коли signals кращі за RxJS, а коли навпаки?", "topic": "angular", "level": 3, "tags": ["signals", "rxjs"]},
+  {"id": "ng-003", "text": "Як побудувати бібліотеку компонентів для кількох застосунків у монорепозиторії?", "topic": "angular", "level": 4, "tags": ["architecture", "monorepo"]},
+  {"id": "llm-001", "text": "Що таке токен і чому вартість запиту залежить від довжини історії?", "topic": "llm", "level": 1, "tags": ["tokens", "cost"]},
+  {"id": "llm-002", "text": "Як працює агентний цикл із tool calling на рівні повідомлень?", "topic": "llm", "level": 2, "tags": ["agents", "tool calling"]},
+  {"id": "llm-003", "text": "Як оцінити якість RAG окремо для пошуку й генерації?", "topic": "llm", "level": 3, "tags": ["rag", "evals"]},
+  {"id": "llm-004", "text": "Як захистити агента з доступом до пошти від непрямої prompt injection?", "topic": "llm", "level": 4, "tags": ["security", "agents"]},
+  {"id": "sql-001", "text": "Чим INNER JOIN відрізняється від LEFT JOIN?", "topic": "sql", "level": 1, "tags": ["joins"]},
+  {"id": "", "text": "Питання без ідентифікатора", "topic": "sql", "level": 2, "tags": []},
+  {"id": "sql-002", "text": "Віконні функції: навіщо PARTITION BY?", "topic": "sql", "level": 7, "tags": ["window functions"]}
+]

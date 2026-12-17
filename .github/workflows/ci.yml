@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # Додавай проєкт у список, коли починаєш його. Тести нерозпочатого проєкту червоні — так задумано.
+        project: [p0-qbank]
+    defaults:
+      run:
+        working-directory: ${{ matrix.project }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - run: uv run ruff check .
+      - run: uv run mypy src
+      - run: uv run pytest
+
+  # Інтеграційні тести з PostgreSQL (p2 CP2b, p3 CP3). Розкоментуй, коли дійдеш до них.
+  # integration:
+  #   runs-on: ubuntu-latest
+  #   services:
+  #     postgres:
+  #       image: postgres:16
+  #       env: {POSTGRES_USER: admin, POSTGRES_PASSWORD: admin, POSTGRES_DB: finance}
+  #       ports: ["5433:5432"]
+  #       options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - uses: astral-sh/setup-uv@v6
+  #     - run: psql postgresql://admin:admin@localhost:5433/finance -f p2-rag/db/seed.sql
+  #     - run: cd p2-rag && uv sync && uv run pytest -m integration
+  #       env: {DATABASE_URL: "postgresql://analyst_ro:analyst_ro@localhost:5433/finance"}

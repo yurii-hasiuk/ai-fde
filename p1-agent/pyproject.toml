@@ -1,0 +1,36 @@
+[project]
+name = "agent"
+version = "0.1.0"
+description = "Проєкт станції 1: асинхронний агент без фреймворку"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.75",
+    "httpx>=0.28",
+    "pydantic>=2.9",
+    "python-dotenv>=1.0",
+    "structlog>=24.4",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.25", "ruff>=0.8", "mypy>=1.13"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["llm: тести з реальним API (потрібен ANTHROPIC_API_KEY)"]
+addopts = "-m 'not llm'"
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC"]
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]

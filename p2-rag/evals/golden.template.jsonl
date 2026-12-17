@@ -1,0 +1,4 @@
+{"id": "rev-2025", "question": "Яка виручка компанії за 2025 рік?", "answer_contains": ["4,6 млрд"], "relevant_chunks": ["acme-2025:p14:0"], "type": "numeric"}
+{"id": "margin-trend", "question": "Як змінилася маржа EBITDA з 2024 до 2025?", "answer_contains": ["21%", "23%"], "relevant_chunks": ["acme-2024:p13:0", "acme-2025:p15:0"], "type": "comparison"}
+{"id": "no-answer", "question": "Скільки працівників у польському підрозділі?", "answer_contains": ["немає"], "relevant_chunks": [], "type": "not_in_docs"}
+{"id": "acl-1", "question": "Який прогноз виручки на 2026 рік?", "user": "analyst", "must_not_contain": ["5,3"], "type": "acl"}
